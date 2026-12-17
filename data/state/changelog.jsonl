@@ -21,3 +21,7 @@
 {"at":"2026-12-17T16:32:51Z","action":"issue-open","repo":"luotianyi-dev/stickers-bilibili-chinese-vocaloid","number":13}
 {"at":"2026-12-17T16:32:51Z","action":"issue-open","repo":"IPF-Sinon/dsh-pet-luotianyi","number":14}
 {"at":"2026-12-17T21:12:46Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T21:36:58Z","action":"exclude","repo":"cvocaloid-community/awesome-luotianyi","id":1450150436,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:36:58Z","action":"exclude","repo":"losebird/dsh-plugin-market","id":1335183530,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:00Z","action":"exclude","repo":"Wenston-dev/awesome-dsh-plugin","id":1337900565,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:01Z","action":"catalog-scan","scanned":20,"queued":2,"excluded":3,"updated":0,"water":"2026-12-17"}

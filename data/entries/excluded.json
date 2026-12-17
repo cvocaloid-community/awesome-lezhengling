@@ -8,6 +8,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1450150436,
+      "full_name": "cvocaloid-community/awesome-luotianyi",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 781258919,
       "full_name": "erzaozi/vits-plugin",
       "reason": "archived",
@@ -26,6 +32,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1335183530,
+      "full_name": "losebird/dsh-plugin-market",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 1496059198,
       "full_name": "Misakago/live2d-public-site-archive-20261214",
       "reason": "archived",
@@ -35,6 +47,12 @@
       "id": 303242841,
       "full_name": "OlafZhang/bilib",
       "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1337900565,
+      "full_name": "Wenston-dev/awesome-dsh-plugin",
+      "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     }
   ]
