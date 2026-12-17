@@ -1,4 +1,705 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 608913369,
+      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
+      "desc": "洛天依，言和，乐正绫V5官方声库",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2023-03-03T01:37:24Z",
+      "archived": false,
+      "fork": false,
+      "score": 147,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1450150436,
+      "full_name": "cvocaloid-community/awesome-luotianyi",
+      "desc": "洛天依开源生态索引 · A curated index of open-source repositories related to Luo Tianyi (洛天依)",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17T12:00:41Z",
+      "archived": false,
+      "fork": false,
+      "score": 133,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "topics:strong",
+        "topics:weak"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "topics:strong",
+        "topics:weak"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1350635162,
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
+      "stars": 11,
+      "language": null,
+      "pushed_at": "2026-12-17T09:40:23Z",
+      "archived": false,
+      "fork": false,
+      "score": 131,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "game-mod",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1183919025,
+      "full_name": "Vel044/vsinger-fanclub-card",
+      "desc": "Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-03-17T04:52:53Z",
+      "archived": false,
+      "fork": false,
+      "score": 121,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong"
+      ],
+      "category_suggestion": "game-mod",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1331552235,
+      "full_name": "YYRMMAYO/xuxin-desktop-pet",
+      "desc": "安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）",
+      "stars": 4,
+      "language": "Kotlin",
+      "pushed_at": "2026-10-31T11:58:35Z",
+      "archived": false,
+      "fork": false,
+      "score": 94,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "desktop-pet",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 761255367,
+      "full_name": "tianyi-fanclub/tianyi-covered-song-lyrics",
+      "desc": "",
+      "stars": 2,
+      "language": null,
+      "pushed_at": "2024-11-10T05:25:19Z",
+      "archived": false,
+      "fork": false,
+      "score": 71,
+      "signals": [
+        "core",
+        "readme:strong",
+        "topics:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong",
+        "topics:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1497672912,
+      "full_name": "1449256968-dev/ace-studio-ling-tianyi",
+      "desc": "ACE Studio 中文歌声调教 Skill · 乐正绫主唱、洛天依和声，含连唱技巧、双声部案例与离线检查工具。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-15T11:17:17Z",
+      "archived": false,
+      "fork": false,
+      "score": 69,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 164273080,
+      "full_name": "Jobsecond/pigeon-pv-list",
+      "desc": "洛天依、言和《鸽子》PV集合",
+      "stars": 5,
+      "language": null,
+      "pushed_at": "2019-04-20T15:31:24Z",
+      "archived": false,
+      "fork": false,
+      "score": 69,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 425279639,
+      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
+      "desc": "Statistics of Chinese Virtual Singers，中文虚拟歌手调查。主要用于发布中文虚拟歌手领域有关数据。",
+      "stars": 6,
+      "language": null,
+      "pushed_at": "2022-04-19T12:41:04Z",
+      "archived": false,
+      "fork": false,
+      "score": 64,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1500254941,
+      "full_name": "cvocaloid-community/awesome-cvocaloid-general",
+      "desc": "中V 综合 · 不针对特定角色の中V相关项目索引（中V社区）",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17T10:38:49Z",
+      "archived": false,
+      "fork": false,
+      "score": 61,
+      "signals": [
+        "core",
+        "readme:strong",
+        "topics:weak"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong",
+        "topics:weak"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1312508326,
+      "full_name": "MUKEKANN/Luo-Agent",
+      "desc": "洛天依风格的本地桌面 AI Agent 实验项目",
+      "stars": 4,
+      "language": "TypeScript",
+      "pushed_at": "2026-07-26T09:08:31Z",
+      "archived": false,
+      "fork": false,
+      "score": 61,
+      "signals": [
+        "core",
+        "description:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "tts-ai",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 442627209,
+      "full_name": "luotianyi-dev/stickers-bilibili-chinese-vocaloid",
+      "desc": "哔哩哔哩 V 家表情包",
+      "stars": 18,
+      "language": "Python",
+      "pushed_at": "2024-08-17T04:37:36Z",
+      "archived": false,
+      "fork": false,
+      "score": 49,
+      "signals": [
+        "core",
+        "description:weak",
+        "owner:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "owner:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1498692764,
+      "full_name": "IPF-Sinon/dsh-pet-luotianyi",
+      "desc": "",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-16T06:55:04Z",
+      "archived": false,
+      "fork": false,
+      "score": 45,
+      "signals": [
+        "core",
+        "name:strong"
+      ],
+      "category_suggestion": "desktop-pet",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "name:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1022493753,
+      "full_name": "jnj52016/yuezhengling-chat",
+      "desc": "乐正绫个人主页与聊天应用",
+      "stars": 3,
+      "language": "TypeScript",
+      "pushed_at": "2025-07-19T08:32:05Z",
+      "archived": false,
+      "fork": false,
+      "score": 39,
+      "signals": [
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 107293531,
+      "full_name": "Luke-lujunxian/Vocaloid-files",
+      "desc": "一个放个人Vocaloid工程的地方",
+      "stars": 4,
+      "language": null,
+      "pushed_at": "2018-09-27T06:02:00Z",
+      "archived": false,
+      "fork": false,
+      "score": 39,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1175163459,
+      "full_name": "Drigrow/120712",
+      "desc": "A website for Luo Tianyi",
+      "stars": 2,
+      "language": "HTML",
+      "pushed_at": "2026-11-10T16:00:08Z",
+      "archived": false,
+      "fork": false,
+      "score": 38,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 41724144,
+      "full_name": "klovelovely/6cf-f00",
+      "desc": "洛天依X乐正绫",
+      "stars": 1,
+      "language": "HTML",
+      "pushed_at": "2015-09-01T07:44:31Z",
+      "archived": false,
+      "fork": false,
+      "score": 38,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 66566853,
+      "full_name": "HevLfreis/Chat2x",
+      "desc": "Drrr like chatroom with anime characters",
+      "stars": 12,
+      "language": "JavaScript",
+      "pushed_at": "2017-01-22T08:20:57Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1319980291,
+      "full_name": "LonakoBc/luo-yi-ba",
+      "desc": "",
+      "stars": 6,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-22T09:32:29Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 281150380,
+      "full_name": "MeetWq/vocal-album-list",
+      "desc": "",
+      "stars": 5,
+      "language": null,
+      "pushed_at": "2023-03-07T04:13:28Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 35365158,
+      "full_name": "NetNerd/MB_VocaDbLyrics",
+      "desc": "A MusicBee lyrics provider for VocaDB.",
+      "stars": 8,
+      "language": "Visual Basic .NET",
+      "pushed_at": "2020-09-08T01:57:27Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1086200878,
+      "full_name": "RhythmWings/More_Collectibles_Figurines",
+      "desc": "逃离鸭科夫 更多二次元手办mod",
+      "stars": 2,
+      "language": null,
+      "pushed_at": "2025-10-30T10:37:26Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 221375594,
+      "full_name": "sandyzikun/voca-fly",
+      "desc": "",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2022-01-30T09:12:19Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1243240481,
+      "full_name": "wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world",
+      "desc": "USTC CG 26 Final Project",
+      "stars": 9,
+      "language": "C#",
+      "pushed_at": "2026-06-06T16:31:22Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    }
+  ]
 }
