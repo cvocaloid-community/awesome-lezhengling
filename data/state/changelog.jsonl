@@ -6,3 +6,17 @@
 {"at":"2026-12-17T12:04:03Z","action":"exclude","repo":"cvocaloid-community/awesome-cvocaloid","id":1499973160,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T12:04:03Z","action":"exclude","repo":"OlafZhang/bilib","id":303242841,"reason":"archived","actor":"automation"}
 {"at":"2026-12-17T12:04:03Z","action":"catalog-scan","scanned":200,"queued":24,"excluded":6,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T16:32:41Z","action":"radar-scan","scanned":38,"queued":0,"excluded":0,"skipped":37,"watermark":"2026-12-17"}
+{"at":"2026-12-17T16:32:44Z","action":"issue-open","repo":"kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source","number":2}
+{"at":"2026-12-17T16:32:45Z","action":"issue-open","repo":"alsunmengy/LuoTianyi-PCB-Art","number":3}
+{"at":"2026-12-17T16:32:45Z","action":"issue-open","repo":"Vel044/vsinger-fanclub-card","number":4}
+{"at":"2026-12-17T16:32:46Z","action":"issue-open","repo":"YYRMMAYO/xuxin-desktop-pet","number":5}
+{"at":"2026-12-17T16:32:47Z","action":"issue-open","repo":"tianyi-fanclub/tianyi-covered-song-lyrics","number":6}
+{"at":"2026-12-17T16:32:47Z","action":"issue-open","repo":"1449256968-dev/ace-studio-ling-tianyi","number":7}
+{"at":"2026-12-17T16:32:48Z","action":"issue-open","repo":"Jobsecond/pigeon-pv-list","number":8}
+{"at":"2026-12-17T16:32:48Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":9}
+{"at":"2026-12-17T16:32:49Z","action":"issue-open","repo":"JingyuNankin/StatisticsOfChineseVirtualSingers","number":10}
+{"at":"2026-12-17T16:32:50Z","action":"issue-open","repo":"cvocaloid-community/awesome-cvocaloid-general","number":11}
+{"at":"2026-12-17T16:32:50Z","action":"issue-open","repo":"MUKEKANN/Luo-Agent","number":12}
+{"at":"2026-12-17T16:32:51Z","action":"issue-open","repo":"luotianyi-dev/stickers-bilibili-chinese-vocaloid","number":13}
+{"at":"2026-12-17T16:32:51Z","action":"issue-open","repo":"IPF-Sinon/dsh-pet-luotianyi","number":14}

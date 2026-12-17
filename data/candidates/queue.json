@@ -32,42 +32,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
-    },
-    {
-      "id": 1450150436,
-      "full_name": "cvocaloid-community/awesome-luotianyi",
-      "desc": "洛天依开源生态索引 · A curated index of open-source repositories related to Luo Tianyi (洛天依)",
-      "stars": 3,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-17T12:00:41Z",
-      "archived": false,
-      "fork": false,
-      "score": 133,
-      "signals": [
-        "core",
-        "description:strong",
-        "description:weak",
-        "name:strong",
-        "topics:strong",
-        "topics:weak"
-      ],
-      "category_suggestion": "audio-assets",
-      "sources": [
-        "catalog"
-      ],
-      "evidence": [
-        "github-search",
-        "core",
-        "description:strong",
-        "description:weak",
-        "name:strong",
-        "topics:strong",
-        "topics:weak"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 2,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/2",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1350635162,
@@ -98,7 +67,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 3,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/3",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1183919025,
@@ -129,7 +102,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 4,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/4",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1331552235,
@@ -160,7 +137,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 5,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/5",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 761255367,
@@ -189,7 +170,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 6,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/6",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1497672912,
@@ -220,7 +205,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 7,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/7",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 164273080,
@@ -251,7 +240,50 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 8,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/8",
+        "created_at": "2026-12-17"
+      }
+    },
+    {
+      "id": 1450150436,
+      "full_name": "cvocaloid-community/awesome-luotianyi",
+      "desc": "洛天依开源生态索引 · A curated index of open-source repositories related to Luo Tianyi (洛天依)",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17T13:13:20Z",
+      "archived": false,
+      "fork": false,
+      "score": 65,
+      "signals": [
+        "core",
+        "name:strong",
+        "topics:strong",
+        "topics:weak"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog",
+        "radar"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "topics:strong",
+        "topics:weak",
+        "commit:17081c6:feat: multi-repo foundation -- characters, tags, ranking, fi"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": {
+        "number": 9,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/9",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 425279639,
@@ -280,7 +312,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 10,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/10",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1500254941,
@@ -309,7 +345,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 11,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/11",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1312508326,
@@ -338,7 +378,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 12,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/12",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 442627209,
@@ -369,7 +413,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 13,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/13",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1498692764,
@@ -396,7 +444,11 @@
       ],
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "issue": null
+      "issue": {
+        "number": 14,
+        "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/14",
+        "created_at": "2026-12-17"
+      }
     },
     {
       "id": 1022493753,
