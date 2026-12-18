@@ -25,3 +25,5 @@
 {"at":"2026-12-17T21:36:58Z","action":"exclude","repo":"losebird/dsh-plugin-market","id":1335183530,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:37:00Z","action":"exclude","repo":"Wenston-dev/awesome-dsh-plugin","id":1337900565,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:37:01Z","action":"catalog-scan","scanned":20,"queued":2,"excluded":3,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-18T00:33:27Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":39,"watermark":"2026-12-18"}
+{"at":"2026-12-18T00:33:29Z","action":"issue-open","repo":"hxj720614-bit/vka-gacha","number":15}
