@@ -66,7 +66,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "issue": {
         "number": 3,
         "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/3",
@@ -169,7 +169,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "issue": {
         "number": 15,
         "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/15",
@@ -318,7 +318,7 @@
       "desc": "中V 综合 · 不针对特定角色の中V相关项目索引（中V社区）",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-19T20:41:05Z",
+      "pushed_at": "2026-12-20T02:43:08Z",
       "archived": false,
       "fork": false,
       "score": 61,
@@ -338,7 +338,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "issue": {
         "number": 11,
         "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/11",
@@ -645,7 +645,7 @@
       "desc": "MohoBot - a stable, long-running, plugin-extensible Discord AI runtime (MVP).",
       "stars": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T14:33:31Z",
+      "pushed_at": "2026-12-20T00:09:30Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -663,7 +663,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "issue": null
     },
     {
@@ -690,7 +690,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "issue": null
     },
     {
@@ -780,7 +780,7 @@
       "desc": "Works that enrich rather than diminish - created from love, not manipulation.",
       "stars": 0,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T19:30:03Z",
+      "pushed_at": "2026-12-19T21:39:54Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -798,7 +798,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "issue": null
     },
     {
