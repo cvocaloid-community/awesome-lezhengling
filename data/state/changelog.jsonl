@@ -51,3 +51,4 @@
 {"at":"2026-12-20T06:17:26Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-20"}
 {"at":"2026-12-20T11:22:27Z","action":"exclude","repo":"TianGetsuKin/suzunaan-indie-patches","id":1504017532,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T11:22:29Z","action":"catalog-scan","scanned":19,"queued":0,"excluded":1,"updated":0,"water":"2026-12-20"}
+{"at":"2026-12-20T13:18:38Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-20"}
