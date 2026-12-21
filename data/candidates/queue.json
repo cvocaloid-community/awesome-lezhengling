@@ -44,7 +44,7 @@
       "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
       "stars": 12,
       "language": null,
-      "pushed_at": "2026-12-21T10:24:37Z",
+      "pushed_at": "2026-12-21T21:10:12Z",
       "archived": false,
       "fork": false,
       "score": 131,
@@ -318,7 +318,7 @@
       "desc": "中V 综合 · 不针对特定角色の中V相关项目索引（中V社区）",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21T13:45:14Z",
+      "pushed_at": "2026-12-21T23:53:57Z",
       "archived": false,
       "fork": false,
       "score": 61,
@@ -672,7 +672,7 @@
       "desc": "VoxLoom Studio is an open-source singing voice synthesis workstation. It provides a multi-track editor, a piano roll with pitch curves, a mixer, MIDI and audio import/export, and the .vlp project format. Voicebanks use the open .vlsound container, which can be built from audio you are licensed to use.",
       "stars": 1,
       "language": null,
-      "pushed_at": "2026-12-19T14:39:03Z",
+      "pushed_at": "2026-12-21T19:49:58Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -690,7 +690,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "issue": null
     },
     {
