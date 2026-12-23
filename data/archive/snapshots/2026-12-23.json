@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-23T12:28:39Z",
+  "day": "2026-12-23",
+  "total": 1,
+  "captured": 1,
+  "freshly_read": 1,
+  "added_since_last": [
+    "jnj52016/yuezhengling-chat"
+  ],
+  "entries": [
+    {
+      "id": 1022493753,
+      "full_name": "jnj52016/yuezhengling-chat",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "乐正绫个人主页与聊天应用",
+      "stars": 3,
+      "language": "TypeScript",
+      "pushed_at": "2025-07-19T08:32:05Z",
+      "archived": false,
+      "added_at": "2026-12-23",
+      "head_sha": "48606fe5ae7dbed8d3b37c6997dbaf24f547c20d",
+      "license": null,
+      "topics": [],
+      "swh_status": "requested",
+      "swh_origin": "https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fjnj52016%2Fyuezhengling-chat"
+    }
+  ]
+}
