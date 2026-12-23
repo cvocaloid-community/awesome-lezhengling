@@ -15,12 +15,15 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**0 个仓库 · 9 个分类 · 构建于 2026-12-23 · 最新仓库活动 -**
+**1 个仓库 · 9 个分类 · 构建于 2026-12-23 · 最新仓库活动 2025-07-19**
 
 | 分类 | 仓库数 |
 | --- | --- |
+| 语音合成与对话 AI | 1 |
+| 音频·乐谱·素材 | 1 |
+| 社区站点与服务 | 1 |
 
-**主要语言**：
+**主要语言**：TypeScript (1)
 <!-- END:STATS -->
 
 ## 关于乐正绫
@@ -50,7 +53,7 @@ _暂无人工精选条目。_
 
 _程序自动取排行前 5 位，已排除精选与 Star 数为 0 的项目。_
 
-_暂无推荐条目。_
+1. [jnj52016/yuezhengling-chat](https://github.com/jnj52016/yuezhengling-chat) `★3 · TypeScript · 标签: 语音合成与对话 AI, 音频·乐谱·素材, 社区站点与服务` — 乐正绫个人主页与聊天应用
 
 ## 排行列表
 
@@ -62,11 +65,15 @@ _暂无。_
 
 ## 已排除列表
 
-→ 已排除 13 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 已排除 18 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## 标签排行
 
-_暂无。_
+完整标签索引见 [docs/TAGS.md](docs/TAGS.md)。
+
+- [语音合成与对话 AI](docs/tags/tts-ai.md) (1)
+- [音频·乐谱·素材](docs/tags/audio-assets.md) (1)
+- [社区站点与服务](docs/tags/community-site.md) (1)
 <!-- END:ENTRIES -->
 
 ## 名单制度

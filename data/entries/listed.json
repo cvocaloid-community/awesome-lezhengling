@@ -1,4 +1,27 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 1022493753,
+      "full_name": "jnj52016/yuezhengling-chat",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "乐正绫个人主页与聊天应用",
+      "stars": 3,
+      "language": "TypeScript",
+      "pushed_at": "2025-07-19T08:32:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-23",
+      "source": "manual",
+      "evidence": [
+        "README: 乐正绫个人主页与聊天应用，支持多种 AI 模型对话；粉丝自制"
+      ],
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "community-site"
+      ]
+    }
+  ]
 }

@@ -74,3 +74,9 @@
 {"at":"2026-12-23T02:18:35Z","action":"catalog-scan","scanned":4,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T02:22:23Z","action":"catalog-scan","scanned":5,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T03:58:32Z","action":"catalog-scan","scanned":7,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T04:58:16Z","action":"add","repo":"jnj52016/yuezhengling-chat","category":"tts-ai","actor":"manual"}
+{"at":"2026-12-23T04:58:43Z","action":"reject","repo":"HevLfreis/Chat2x","reason":"通用二次元聊天室，中V 角色仅为可选聊天角色之一","actor":"manual"}
+{"at":"2026-12-23T04:58:44Z","action":"reject","repo":"moa4u/moa","reason":"通用 Discord AI 运行时，中V 仅为导入的提示词素材之一","actor":"manual"}
+{"at":"2026-12-23T04:58:46Z","action":"reject","repo":"NetNerd/MB_VocaDbLyrics","reason":"通用 VocaDB 歌词插件，覆盖日系与中V，非中V主题","actor":"manual"}
+{"at":"2026-12-23T04:58:47Z","action":"reject","repo":"RhythmWings/More_Collectibles_Figurines","reason":"通用二次元手办 mod，中V 角色仅占少量","actor":"manual"}
+{"at":"2026-12-23T04:58:49Z","action":"reject","repo":"sandyzikun/voca-fly","reason":"通用 V 家音频档案，中V 仅应援色表与少量内容","actor":"manual"}

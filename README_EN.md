@@ -15,12 +15,15 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**0 repositories · 9 categories · built 2026-12-23 · newest repository activity -**
+**1 repositories · 9 categories · built 2026-12-23 · newest repository activity 2025-07-19**
 
 | Category | Repos |
 | --- | --- |
+| TTS & AI | 1 |
+| Audio & Assets | 1 |
+| Community | 1 |
 
-**Primary languages**：
+**Primary languages**：TypeScript (1)
 <!-- END:STATS -->
 
 ## About Yuezheng Ling
@@ -50,7 +53,7 @@ _No featured entries yet._
 
 _Automatically the top 5 by stars, excluding featured entries and those with 0 stars._
 
-_Nothing recommended yet._
+1. [jnj52016/yuezhengling-chat](https://github.com/jnj52016/yuezhengling-chat) `★3 · TypeScript · tags: TTS & AI, Audio & Assets, Community` — 乐正绫个人主页与聊天应用
 
 ## Ranked
 
@@ -62,11 +65,15 @@ _None._
 
 ## Excluded
 
-→ 13 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 18 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## By tag
 
-_None._
+Full tag index: [docs/TAGS.md](docs/TAGS.md).
+
+- [TTS & AI](docs/tags/tts-ai.md) (1)
+- [Audio & Assets](docs/tags/audio-assets.md) (1)
+- [Community](docs/tags/community-site.md) (1)
 <!-- END:ENTRIES -->
 
 ## List policy
