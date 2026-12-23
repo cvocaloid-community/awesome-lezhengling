@@ -81,3 +81,4 @@
 {"at":"2026-12-23T04:58:47Z","action":"reject","repo":"RhythmWings/More_Collectibles_Figurines","reason":"通用二次元手办 mod，中V 角色仅占少量","actor":"manual"}
 {"at":"2026-12-23T04:58:49Z","action":"reject","repo":"sandyzikun/voca-fly","reason":"通用 V 家音频档案，中V 仅应援色表与少量内容","actor":"manual"}
 {"at":"2026-12-23T05:01:34Z","action":"catalog-scan","scanned":8,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T09:57:06Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-23"}
