@@ -27,7 +27,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "issue": {
         "number": 19,
         "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/19",
@@ -58,7 +58,34 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "issue": null
+    },
+    {
+      "id": 1338429048,
+      "full_name": "MF-Dust/Nori.Desktop",
+      "desc": "从信息之海，来到你的桌面。",
+      "stars": 74,
+      "language": "C#",
+      "pushed_at": "2026-12-26T01:18:48Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
       "issue": null
     }
   ]
