@@ -7,7 +7,7 @@
       "desc": "",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-12-27T01:15:37Z",
+      "pushed_at": "2026-12-27T04:19:52Z",
       "archived": false,
       "fork": false,
       "score": 101,
@@ -33,6 +33,33 @@
         "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/19",
         "created_at": "2026-12-25"
       }
+    },
+    {
+      "id": 1404448537,
+      "full_name": "fangyugit/FClassPal",
+      "desc": "适合在班级大屏使用的 多平台快捷方式桌面小部件",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-27T10:35:39Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "issue": null
     },
     {
       "id": 1510935930,
