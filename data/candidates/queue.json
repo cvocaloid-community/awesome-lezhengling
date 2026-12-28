@@ -2,6 +2,37 @@
   "version": 1,
   "entries": [
     {
+      "id": 1350635162,
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
+      "stars": 12,
+      "language": null,
+      "pushed_at": "2026-12-27T18:08:14Z",
+      "archived": false,
+      "fork": false,
+      "score": 131,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "game-mod",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "issue": null
+    },
+    {
       "id": 1510217591,
       "full_name": "kun14s/Conts-VSinger",
       "desc": "",
@@ -27,7 +58,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "issue": {
         "number": 19,
         "url": "https://github.com/cvocaloid-community/awesome-lezhengling/issues/19",
@@ -35,12 +66,41 @@
       }
     },
     {
+      "id": 1484350488,
+      "full_name": "hxj720614-bit/vka-gacha",
+      "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-27T10:25:47Z",
+      "archived": false,
+      "fork": false,
+      "score": 72,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "issue": null
+    },
+    {
       "id": 1404448537,
       "full_name": "fangyugit/FClassPal",
       "desc": "适合在班级大屏使用的 多平台快捷方式桌面小部件",
       "stars": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-12-27T10:35:39Z",
+      "pushed_at": "2026-12-28T01:59:51Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -58,7 +118,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "issue": null
     },
     {
