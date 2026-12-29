@@ -2,11 +2,35 @@
   "version": 1,
   "entries": [
     {
+      "id": 1404448537,
+      "full_name": "fangyugit/FClassPal",
+      "reason": "班级大屏桌面快捷方式小部件，与中V无关",
+      "by": "manual",
+      "at": "2026-12-29",
+      "issue": null
+    },
+    {
       "id": 66566853,
       "full_name": "HevLfreis/Chat2x",
       "reason": "通用二次元聊天室，中V 角色仅为可选聊天角色之一",
       "by": "manual",
       "at": "2026-12-23",
+      "issue": null
+    },
+    {
+      "id": 1510935930,
+      "full_name": "Korhii/GlobalVoiceRender-Preview",
+      "reason": "《深空当铺》Mod 配音试听导航，中V 角色仅个别语音包",
+      "by": "manual",
+      "at": "2026-12-29",
+      "issue": null
+    },
+    {
+      "id": 1338429048,
+      "full_name": "MF-Dust/Nori.Desktop",
+      "reason": "原创角色 Nori 的 Live2D 桌面伴侣，仅化用洛天依歌曲歌名意象，非中V主题",
+      "by": "manual",
+      "at": "2026-12-29",
       "issue": null
     },
     {

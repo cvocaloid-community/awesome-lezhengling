@@ -124,4 +124,7 @@
 {"at":"2026-12-28T15:04:38Z","action":"catalog-scan","scanned":21,"queued":0,"excluded":0,"updated":0,"water":"2026-12-28"}
 {"at":"2026-12-28T17:46:58Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:21:33Z","action":"catalog-scan","scanned":26,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T01:49:05Z","action":"reject","repo":"fangyugit/FClassPal","reason":"班级大屏桌面快捷方式小部件，与中V无关","actor":"manual"}
+{"at":"2026-12-29T01:49:07Z","action":"reject","repo":"Korhii/GlobalVoiceRender-Preview","reason":"《深空当铺》Mod 配音试听导航，中V 角色仅个别语音包","actor":"manual"}
+{"at":"2026-12-29T01:49:08Z","action":"reject","repo":"MF-Dust/Nori.Desktop","reason":"原创角色 Nori 的 Live2D 桌面伴侣，仅化用洛天依歌曲歌名意象，非中V主题","actor":"manual"}
 {"at":"2026-12-29T01:52:35Z","action":"radar-scan","scanned":29,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
