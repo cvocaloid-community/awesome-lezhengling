@@ -129,4 +129,4 @@
 {"at":"2026-12-29T01:49:08Z","action":"reject","repo":"MF-Dust/Nori.Desktop","reason":"原创角色 Nori 的 Live2D 桌面伴侣，仅化用洛天依歌曲歌名意象，非中V主题","actor":"manual"}
 {"at":"2026-12-29T01:52:35Z","action":"radar-scan","scanned":29,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
 {"at":"2026-12-29T02:01:02Z","action":"catalog-scan","scanned":5,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
-{"at":"2026-12-29T02:21:10Z","action":"catalog-scan","scanned":7,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T02:21:34Z","action":"catalog-scan","scanned":7,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
